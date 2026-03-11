@@ -47,7 +47,7 @@ def main():
                 if ass.collide_with(shot):
                     log_event("asteroid_shot")
                     shot.kill()
-                    ass.kill()
+                    ass.split()
         
 
 
