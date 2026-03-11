@@ -27,12 +27,12 @@ A classic arcade-style Asteroids game built with Python and Pygame. Navigate thr
 
 ### Prerequisites
 ```bash
-pip install pygame
+uv pip install pygame
 ```
 
 ### Running the Game
 ```bash
-python main.py
+uv run main.py
 ```
 
 ## 📁 Project Structure
